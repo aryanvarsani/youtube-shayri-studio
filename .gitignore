@@ -1,0 +1,35 @@
+# Sensitive Data
+.env
+token.json
+client_secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.env/
+
+# Logs
+logs/
+*.log
+
+# Project specific
+output_videos/
+tmp_image_*.png
+tmp_voice_*.wav
+*.mp4
+*.wav
+*.png
+
+# Exclude assets from cleanup but keep the folder
+# We want to keep font.ttf, background_music.mp3, and default_image.png
+# but sometimes OS generated files or junk might be in there.
+assets/.DS_Store
+assets/Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
